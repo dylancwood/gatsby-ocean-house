@@ -7,6 +7,8 @@
   Gatsby Starter Portfolio: Jodie
 </h1>
 
+kjl
+
 <p align="center">
   <a href="https://github.com/LekoArts/gatsby-starter-portfolio-jodie/blob/master/LICENSE">
     <img src="https://img.shields.io/badge/license-0BSD-blue.svg" alt="Gatsby Starter Portfolio: Jodie is released under the 0BSD license." />
