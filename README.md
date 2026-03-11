@@ -31,6 +31,8 @@ Also be sure to check out other [Free & Open Source Gatsby Themes](https://theme
 ## ✨ Features
 
 - MDX
+
+- 
 - Fully customizable through the usage of Gatsby Themes (and Theme UI)
 - Create a project by creating an MDX file and dropping the images into the same folder
 - Extensible custom pages
